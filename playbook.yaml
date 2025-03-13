@@ -1,0 +1,8 @@
+---
+- name: Development and hackery
+  hosts: all
+  gather_facts: false
+  tasks:
+    - name: Show me the concatenated paths
+      ansible.builtin.debug:
+        var: paths.concatenated_path

@@ -1,0 +1,4 @@
+plugin: dir_inventory
+base_dirs:
+- foo
+- bar

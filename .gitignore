@@ -1,0 +1,5 @@
+.vscode/
+.ansible/
+__pycache__/
+ve/
+ansible-navigator.log
